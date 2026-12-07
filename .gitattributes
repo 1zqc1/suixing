@@ -10,3 +10,4 @@ gradlew.bat text eol=crlf
 
 # Keep the exact bytes of the M2/M3 delivery fixtures.
 /perception/m2-m3/inputs/m1-handoff-v0.1/** -text
+/firmware/stm32c532/reference/** -text
